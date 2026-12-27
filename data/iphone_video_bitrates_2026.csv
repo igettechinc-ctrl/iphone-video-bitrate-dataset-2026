@@ -1,0 +1,10 @@
+mode_id,resolution,fps,codec,models,mb_per_min,gb_per_hour,typical_hevc_savings_pct,notes
+1080p_30fps_hevc,1920x1080,30,HEVC,iPhone 13-18,60,3.52,45,Baseline everyday clip size
+1080p_60fps_hevc,1920x1080,60,HEVC,iPhone 13-18,95,5.57,50,Smooth social & sports clips
+1080p_30fps_spatial,1920x1080,30,MV-HEVC,iPhone 15 Pro-18 Pro,130,7.62,40,Stereoscopic headset playback
+4k_24fps_hevc,3840x2160,24,HEVC,iPhone 13-18,135,7.91,58,Cinematic cadence with lower storage
+4k_30fps_hevc,3840x2160,30,HEVC,iPhone 13-18,170,9.96,62,Best default for family travel clips
+4k_60fps_hevc,3840x2160,60,HEVC,iPhone 13-18,400,23.44,68,Fills 128 GB devices quickly
+4k_120fps_dv,3840x2160,120,HEVC Dolby Vision,iPhone 16 Pro-18 Pro,720,42.19,70,Flagship slow-motion HDR
+4k_30fps_prores,3840x2160,30,ProRes 422 HQ,iPhone 13 Pro-18 Pro,3000,175.78,85,Post-production archival only
+4k_60fps_prores,3840x2160,60,ProRes 422 HQ,iPhone 15 Pro-18 Pro,6000,351.56,88,Requires external USB-C SSD recording
